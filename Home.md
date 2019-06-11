@@ -6,4 +6,10 @@ I have the solution ! => LazyForecast :)
 
 It check the weather forecast the next 12 hours and check the precipitation accumulation. And send me a SMS directly to my phone to tell me to take my raincoat or not :) ( I'm not too lazy to check my SMS ! )
 
+The script can be used with free or trial API and providers. It's based on:
+
+Twilio, to send SMS ( free trial to one verified phone number )
+Weatherbit, free to get weather forcast hourly for the next 48 hours
+pythonanywhere, free up to one app and one daily task. This allows you to run the script daily, say, every morning, 5 minutes before you leave for work ? :)
+
 ![](https://github.com/cgtoolbox/LazyForecast/blob/master/lazy_forecast_sms.jpg)
