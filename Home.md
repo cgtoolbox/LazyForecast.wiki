@@ -6,4 +6,4 @@ I have the solution ! => LazyForecast :)
 
 It check the weather forecast the next 12 hours and check the precipitation accumulation. And send me a SMS directly to my phone to tell me to take my raincoat or not :) ( I'm not too lazy to check my SMS ! )
 
-
+![](https://github.com/cgtoolbox/LazyForecast/blob/master/lazy_forecast_sms.jpg)
